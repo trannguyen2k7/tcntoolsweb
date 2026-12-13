@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Unit Converter - TCNTools</title>
+    <link rel="stylesheet" href="../assets/css/unit-converter.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-top">
+
+
+            <div class="logo">
+                <a href="../index.html"></a>
+                <img src="../assets/images/logo.png" alt="Ntools Logo">
+            </div>
+
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Nhập công cụ bạn muốn tìm kiếm..."
+                        autocomplete="off">
+                    <button type="button" id="searchButton">
+                        🔎
+                    </button>
+                </div>
+                <div class="search-suggestions" id="searchSuggestions"></div>
+            </div>
+        </div>
+
+
+        <nav class="navbar">
+            <div class="link">
+
+                <a href="../index.html">Trang Chủ</a>
+                <div class="dropdown">
+                    <button class="dropdown-toggle" type="button">
+                        Công cụ
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="../tools/date-counter.html">Đếm Ngày</a>
+                        <a href="../tools/unit-converter.html">Đổi đơn vị</a>
+                        <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
+                    </div>
+                </div>
+                <a href="../tools/date-counter.html">Đếm ngày</a>
+                <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
+                <a href="../tools/unit-converter.html">Chuyển đổi đơn vị</a>
+                <a href="../introduce.html">Giới thiệu</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <div class="converter-grid">
+            <div class="length-converter">
+                <h2>Chuyển đổi độ dài</h2>
+                <input type="number" id="valueUnit" step="any" placeholder="Nhập giá trị">
+                <select id="fromUnit">
+                    <option value="mm">Milimét (mm)</option>
+                    <option value="cm">Xentimét (cm)</option>
+                    <option value="dm">Đềximét (dm)</option>
+                    <option value="m" selected>Mét (m)</option>
+                    <option value="dam">Đềcamét (dam)</option>
+                    <option value="hm">Hectômét (hm)</option>
+                    <option value="km">Kilômét (km)</option>
+                </select>
+
+
+                <input type="text" id="result" placeholder="Kết quả" readonly>
+                <select id="toUnit">
+                    <option value="mm">Milimét (mm)</option>
+                    <option value="cm">Xentimét (cm)</option>
+                    <option value="dm">Đềximét (dm)</option>
+                    <option value="m" selected>Mét (m)</option>
+                    <option value="dam">Đềcamét (dam)</option>
+                    <option value="hm">Hectômét (hm)</option>
+                    <option value="km">Kilômét (km)</option>
+                </select>
+            </div>
+
+
+
+
+            <div class="mass-converter">
+                <h2>Chuyển đổi khối lượng</h2>
+
+                <input type="number" id="massValue" step="any" placeholder="Nhập giá trị">
+
+                <select id="fromMass">
+                    <option value="mg">Milligam (mg)</option>
+                    <option value="g">Gam (g)</option>
+                    <option value="lang">Lạng (100g)</option>
+                    <option value="kg" selected>Kilôgam (kg)</option>
+                    <option value="yen">Yến</option>
+                    <option value="ta">Tạ</option>
+                    <option value="tan">Tấn</option>
+                </select>
+
+                <input type="text" id="massResult" placeholder="Kết quả" readonly>
+
+
+                <select id="toMass">
+                    <option value="mg">Milligam (mg)</option>
+                    <option value="g">Gam (g)</option>
+                    <option value="lang">Lạng (100g)</option>
+                    <option value="kg" selected>Kilôgam (kg)</option>
+                    <option value="yen">Yến</option>
+                    <option value="ta">Tạ</option>
+                    <option value="tan">Tấn</option>
+                </select>
+            </div>
+
+
+            <div class="temperature-converter">
+                <h2>Chuyển đổi nhiệt độ</h2>
+
+                <input type="number" id="temperatureValue" step="any" placeholder="Nhập giá trị">
+
+                <select id="fromTemperature">
+                    <option value="celsius" selected>Celsius (°C)</option>
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+                    <option value="kelvin">Kelvin (K)</option>
+
+                </select>
+
+                <input type="text" id="temperatureResult" placeholder="Kết quả" readonly>
+
+
+                <select id="toTemperature">
+                    <option value="celsius" selected>Celsius (°C)</option>
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+                    <option value="kelvin">Kelvin (K)</option>
+
+                </select>
+            </div>
+
+
+
+            <div class="volume-converter">
+                <h2>Chuyển đổi thể tích/dung tích</h2>
+
+                <input type="number" id="volumeValue" step="any" placeholder="Nhập giá trị">
+
+                <select id="fromVolume">
+                    <option value="ml">Mililít (ml)</option>
+                    <option value="L"> Lít (lít)</option>
+                    <option value="m3"> Mét khối (m³)</option>
+                    <option value="gal">Gallon Mỹ (gal)</option>
+                    <option value="cup">Cốc Mỹ (cup)</option>
+
+                </select>
+
+                <input type="text" id="volumeResult" placeholder="Kết quả" readonly>
+
+
+                <select id="toVolume">
+                    <option value="ml">Mililít (ml)</option>
+                    <option value="L"> Lít (lít)</option>
+                    <option value="m3"> Mét khối (m³)</option>
+                    <option value="gal">Gallon Mỹ (gal)</option>
+                    <option value="cup">Cốc Mỹ (cup)</option>
+                </select>
+            </div>
+
+
+            <section class="related-tools">
+                <h2>Khám phá thêm công cụ</h2>
+                <p class="related-description">
+                    Những công cụ hữu ích khác dành cho bạn.
+                </p>
+
+                <div class="tools-container">
+                    <a href="date-counter.html" class="tool-card">
+                        <img src="../assets/images/date-counter.png" alt="Đếm ngày">
+                        <h3>Đếm ngày</h3>
+                    </a>
+
+                    <a href="random-wheel.html" class="tool-card">
+                        <img src="../assets/images/random-wheel.png" alt="Vòng quay ngẫu nhiên">
+                        <h3>Vòng quay ngẫu nhiên</h3>
+                    </a>
+                </div>
+            </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>TCNTools</h2>
+                <p>Công cụ trực tuyến hữu ích, đơn giản và chính xác</p>
+
+            </div>
+
+            <div class="footer-links">
+                <h3>Khám phá</h3>
+                <a href="../index.html">Trang chủ</a>
+                <a href="../index.html#tools">Công cụ</a>
+                <a href="../introduce.html">Giới thiệu</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Liên hệ</h3>
+                <p>Email: tranchinguyenforwork@gmail.com</p>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TCNTools. All rights reserved.</p>
+        </div>
+
+
+
+        <script src="../assets/js/unit-converter.js"></script>
+        <script src="../assets/js/search-tools.js"></script>
+        <script src="../assets/js/dropdown.js"></script>
+</body>
+
+
+</html>

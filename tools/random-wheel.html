@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Date Counter - TCNTools</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="../assets/css/random-wheel.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-top">
+
+
+            <div class="logo">
+                <a href="../index.html"></a>
+                <img src="../assets/images/logo.png" alt="Ntools Logo">
+            </div>
+
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Nhập công cụ bạn muốn tìm kiếm..."
+                        autocomplete="off">
+                    <button type="button" id="searchButton">
+                        🔎
+                    </button>
+                </div>
+                <div class="search-suggestions" id="searchSuggestions"></div>
+            </div>
+        </div>
+
+
+        <nav class="navbar">
+            <div class="link">
+                <a href="../index.html">Trang Chủ</a>
+                <div class="dropdown">
+                    <button class="dropdown-toggle" type="button">
+                        Công cụ
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="../tools/date-counter.html">Đếm Ngày</a>
+                        <a href="../tools/unit-converter.html">Đổi đơn vị</a>
+                        <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
+                    </div>
+                </div>
+                <a href="../tools/date-counter.html">Đếm ngày</a>
+                <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
+                <a href="../tools/unit-converter.html">Chuyển đổi đơn vị</a>
+                <a href="../introduce.html">Giới thiệu</a>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+    <main>
+        <section class="random-wheel">
+            <div class="tool-header">
+                <h1>Random Wheel</h1>
+                <p> Vòng quay ngẫu nhiên</p>
+            </div>
+
+            <div class="wheel-input">
+                <label for="options">Danh sách lựa chọn</label>
+                <textarea id="options"
+                    placeholder="Nhập mỗi lựa chọn trên một dòng (ví dụ mèo xuống dòng chuột)"></textarea>
+                <button id="confirmButton">OK</button>
+            </div>
+
+            <div class="wheel-container">
+                <div class="pointer"></div>
+                <canvas id="wheelCanvas" width="400" height="400"></canvas>
+                <button id="spinButton">Quay ngay</button>
+            </div>
+
+            <div id="resultBox" hidden>
+                <h2>Kết quả vòng quay</h2>
+
+                <table>
+                    <tr>
+                        <th>Chúc Mừng 🎉</th>
+                    </tr>
+                    <tr>
+                        <td id="winner"></td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section class="related-tools">
+            <h2>Khám phá thêm công cụ</h2>
+            <p class="related-description">
+                Những công cụ hữu ích khác dành cho bạn.
+            </p>
+
+            <div class="tools-container">
+                <a href="date-counter.html" class="tool-card">
+                    <img src="../assets/images/date-counter.png" alt="Đếm ngày">
+                    <h3>Đếm ngày</h3>
+                </a>
+
+                <a href="unit-converter.html" class="tool-card">
+                    <img src="../assets/images/unit-converter.png" alt="Đổi đơn vị">
+                    <h3>Đổi đơn vị</h3>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>TCNTools</h2>
+                <p>Công cụ trực tuyến hữu ích, đơn giản và chính xác</p>
+
+            </div>
+
+            <div class="footer-links">
+                <h3>Khám phá</h3>
+                <a href="../index.html">Trang chủ</a>
+                <a href="../index.html#tools">Công cụ</a>
+                <a href="../introduce.html">Giới thiệu</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Liên hệ</h3>
+                <p>Email: tranchinguyenforwork@gmail.com</p>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TCNTools. All rights reserved.</p>
+        </div>
+
+
+        <script src="../assets/js/random-wheel.js"></script>
+        <script src="../assets/js/search-tools.js"></script>
+        <script src="../assets/js/dropdown.js"></script>
+
+</body>
+
+</html>

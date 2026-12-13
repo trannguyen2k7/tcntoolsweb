@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Date Counter - TCNTools</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="../assets/css/date_counter.css">
+</head>
+
+<body>
+
+   <header>
+        <div class="header-top">
+            <div class="logo">
+                <a href="../index.html"></a>
+                <img src="../assets/images/logo.png" alt="Ntools Logo">
+            </div>
+
+            <div class="search-container">
+                <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Nhập công cụ bạn muốn tìm kiếm..." autocomplete="off">
+                <button type="button" id="searchButton">
+                    🔎
+                </button>
+                </div>
+                <div class="search-suggestions" id="searchSuggestions"></div>
+            </div>
+        </div>
+
+
+        <nav class="navbar">
+            <div class="link">
+                <a href="../index.html">Trang Chủ</a>
+                 <div class="dropdown">
+                    <button class="dropdown-toggle" type="button">
+                        Công cụ
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="../tools/date-counter.html">Đếm Ngày</a>
+                        <a href="../tools/unit-converter.html">Đổi đơn vị</a>
+                        <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
+                    </div>
+                </div>
+                <a href="../tools/date-counter.html">Đếm ngày</a>
+                <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
+                <a href="../tools/unit-converter.html">Chuyển đổi đơn vị</a>
+                <a href="../introduce.html">Giới thiệu</a>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+
+
+    <main>
+        <section class="date-counter">
+
+            <div class="tool-header">
+                <h1>Date Counter</h1>
+                <p> Tính khoảng cách giữa hai ngày</p>
+            </div>
+
+            <div class="date-inputs">
+
+                <div class="input-group">
+                    <label for="startDate">Ngày bắt đầu:</label>
+                    <input type="text" id="startDate" placeholder="Chọn ngày bắt đầu">
+                </div>
+
+
+                <div class="input-group">
+                    <label for="endDate">Ngày kết thúc:</label>
+                    <input type="text" id="endDate" placeholder="Chọn ngày kết thúc">
+                </div>
+            </div>
+
+
+            <div class="result-card">
+                <p>kết quả: <span id="result">0</span></p>
+            </div>
+        </section>
+
+        <section class="related-tools">
+            <h2>Khám phá thêm công cụ</h2>
+            <p class="related-description">
+                Những công cụ hữu ích khác dành cho bạn.
+            </p>
+
+            <div class="tools-container">
+                <a href="unit-converter.html" class="tool-card">
+                    <img src="../assets/images/unit-converter.png" alt="Đổi đơn vị">
+                    <h3>Đổi đơn vị</h3>
+                </a>
+
+                <a href="random-wheel.html" class="tool-card">
+                    <img src="../assets/images/random-wheel.png" alt="Vòng quay ngẫu nhiên">
+                    <h3>Vòng quay ngẫu nhiên</h3>
+                </a>
+            </div>
+        </section>
+
+
+
+
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>TCNTools</h2>
+                <p>Công cụ trực tuyến hữu ích, đơn giản và chính xác</p>
+
+            </div>
+
+            <div class="footer-links">
+                <h3>Khám phá</h3>
+                <a href="../index.html">Trang chủ</a>
+                <a href="../index.html#tools">Công cụ</a>
+                <a href="../introduce.html">Giới thiệu</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Liên hệ</h3>
+                <p>Email: tranchinguyenforwork@gmail.com</p>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TCNTools. All rights reserved.</p>
+        </div>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+        <script src="../assets/js/date-counter.js"></script>
+        <script src="../assets/js/search-tools.js"></script>
+        <script src="../assets/js/dropdown.js"></script>
+
+</body>
+
+</html>
